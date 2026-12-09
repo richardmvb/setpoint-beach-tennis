@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>BT Fácil mudou de endereço</title>
+  <script>
+    // Old address: /setpoint-beach-tennis/<path>?<query>#<hash>. Keep the path, the query (invite and live tokens) and the hash.
+    (function () {
+      var old = '/setpoint-beach-tennis/';
+      var path = location.pathname;
+      var rest = path.indexOf(old) === 0 ? path.slice(old.length) : '';
+      location.replace(location.origin + '/bt-facil/' + rest + location.search + location.hash);
+    })();
+  </script>
+</head>
+<body>
+  <p>O BT Fácil mudou de endereço. <a href="/bt-facil/">Abrir o BT Fácil</a>.</p>
+</body>
+</html>
